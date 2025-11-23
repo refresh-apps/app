@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "latestVersionCode": 3,
+  "minSupportedVersionCode": 1,
+  "forceUpdate": false,
+  "showEveryHours": 6,
+  "title": "تحديث جديد متوفر",
+  "message": "يتوفر إصدار جديد يحسّن الأداء ويصلح بعض المشكلات.\nننصحك بالتحديث الآن.",
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=dev.appstime.mohasaba"
+}
